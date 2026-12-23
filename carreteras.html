@@ -91,12 +91,12 @@
                 <div class="stat-card__label">muertes diarias en siniestros viales</div>
             </div>
             <div class="stat-card stat-card--alert">
-                <div class="stat-card__number">16,654</div>
-                <div class="stat-card__label">muertes al año (2024)</div>
+                <div class="stat-card__number">16,513</div>
+                <div class="stat-card__label">muertes al año (2025, INEGI)</div>
             </div>
             <div class="stat-card stat-card--alert">
-                <div class="stat-card__number">+4.8%</div>
-                <div class="stat-card__label">aumento 2014-2024</div>
+                <div class="stat-card__number">−0.8%</div>
+                <div class="stat-card__label">cambio 2015-2025</div>
             </div>
             <div class="stat-card">
                 <div class="stat-card__number">Top 3</div>
@@ -115,13 +115,13 @@
         <!-- CHARTS -->
         <div class="charts-grid">
             <div class="chart-container" style="max-height:none;overflow:visible;">
-                <h3>🌍 Comparativo internacional: cambio en muertes viales 2014-2024</h3>
+                <h3>🌍 Comparativo internacional: cambio en muertes viales 2014-2024 (ITF)</h3>
                 <div style="position:relative;width:100%;height:250px;">
                     <canvas id="chartComparativo"></canvas>
                 </div>
             </div>
             <div class="chart-container" style="max-height:none;overflow:visible;">
-                <h3>📈 Tendencia de muertes viales en México (2014-2024)</h3>
+                <h3>📈 Muertes viales en México, 2015-2025 (INEGI)</h3>
                 <div style="position:relative;width:100%;height:280px;">
                     <canvas id="chartTendencia"></canvas>
                 </div>
@@ -223,9 +223,9 @@
         <p>Pero hay una pregunta que nadie hizo: <strong>¿cuánto de esa inversión va a salvar vidas?</strong></p>
 
         <h3>La otra cifra que nadie mencionó</h3>
-        <p>Mientras celebramos kilómetros nuevos, 45 personas mueren cada día en siniestros viales en México. Son 16,654 al año, según el <em>Road Safety Annual Report 2025</em> del International Transport Forum. Estamos entre los tres países de América con más muertes viales, junto con Estados Unidos y Brasil.</p>
+        <p>Mientras celebramos kilómetros nuevos, 45 personas mueren cada día en siniestros viales en México. Fueron 16,513 en 2025, según los microdatos de defunciones del INEGI. Estamos entre los tres países de América con más muertes viales, junto con Estados Unidos y Brasil.</p>
 
-        <p>Y la tendencia no mejora. Entre 2014 y 2024, las muertes viales en México aumentaron 4.8%. En el mismo período, Noruega las redujo 40%, Corea 47% y Lituania 54%.</p>
+        <p>Y la tendencia no mejora. Entre 2015 y 2025, las muertes viales en México apenas cambiaron: −0.8%. En contraste, entre 2014 y 2024 Noruega las redujo 40%, Corea 47% y Lituania 54%, según el <em>Road Safety Annual Report 2025</em> del International Transport Forum.</p>
 
         <blockquote><p>La diferencia no es presupuesto. Es enfoque.</p></blockquote>
 
@@ -333,10 +333,10 @@ const ctxTend = document.getElementById('chartTendencia');
 new Chart(ctxTend, {
     type: 'line',
     data: {
-        labels: ['2014','2015','2016','2017','2018','2019','2020','2021','2022','2023','2024'],
+        labels: ['2015','2016','2017','2018','2019','2020','2021','2022','2023','2024','2025'],
         datasets: [{
             label: 'Muertes viales',
-            data: [15886,16039,16185,15854,16120,15954,13764,16128,16421,16772,16654],
+            data: [16645,16761,16419,16035,15156,14020,15119,16414,17280,17079,16513],
             borderColor: '#E5243B',
             backgroundColor: 'rgba(229,36,59,0.1)',
             fill: true,

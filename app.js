@@ -82,7 +82,7 @@ const darkChartOptions = {
     },
     scales: {
         x: { ticks: { color: 'rgba(255,255,255,0.6)' }, grid: { color: chartColors.grid } },
-        y: { ticks: { color: 'rgba(255,255,255,0.6)' }, grid: { color: chartColors.grid } }
+        y: { beginAtZero: true, ticks: { color: 'rgba(255,255,255,0.6)' }, grid: { color: chartColors.grid } }
     }
 };
 
@@ -93,11 +93,11 @@ function initCharts() {
         new Chart(ctx1, {
             type: 'line',
             data: {
-                labels: ['2015', '2016', '2017', '2018', '2019', '2020', '2021', '2022', '2023'],
+                labels: ['2015', '2016', '2017', '2018', '2019', '2020', '2021', '2022', '2023', '2024', '2025'],
                 datasets: [
                     {
-                        label: 'Total motociclistas',
-                        data: [1541, 1844, 1935, 1890, 1948, 1986, 2244, 2481, 2885],
+                        label: 'Estimadas',
+                        data: [2636, 3124, 3434, 3557, 3809, 4096, 4544, 5263, 5979, 6810, 6893],
                         borderColor: chartColors.accent,
                         backgroundColor: 'rgba(229,36,59,0.1)',
                         borderWidth: 3,
@@ -107,16 +107,8 @@ function initCharts() {
                         pointBackgroundColor: chartColors.accent
                     },
                     {
-                        label: 'Hombres',
-                        data: [1397, 1654, 1760, 1704, 1763, 1789, 2000, 2205, 2585],
-                        borderColor: chartColors.primary,
-                        borderWidth: 2,
-                        tension: 0.3,
-                        pointRadius: 3
-                    },
-                    {
-                        label: 'Mujeres',
-                        data: [144, 190, 175, 186, 185, 197, 244, 276, 300],
+                        label: 'Codificadas como motociclista',
+                        data: [1541, 1844, 1935, 1890, 1948, 1986, 2244, 2481, 2885, 3405, 3470],
                         borderColor: chartColors.orange,
                         borderWidth: 2,
                         tension: 0.3,
@@ -128,15 +120,15 @@ function initCharts() {
         });
     }
 
-    // Tipo de usuario 2023
+    // Tipo de usuario 2025 (estimadas)
     const ctx2 = document.getElementById('chartTipoUsuario');
     if (ctx2) {
         new Chart(ctx2, {
             type: 'doughnut',
             data: {
-                labels: ['Motociclistas', 'Peatones', 'Vehículo', 'Ciclistas', 'Sin especificar'],
+                labels: ['Motociclistas', 'Peatones', 'Vehículo', 'Ciclistas', 'Carga y autobús'],
                 datasets: [{
-                    data: [2885, 3104, 2159, 190, 8942],
+                    data: [6893, 5155, 3627, 342, 497],
                     backgroundColor: [
                         chartColors.accent,
                         chartColors.primary,
@@ -168,10 +160,10 @@ function initCharts() {
         new Chart(ctx3, {
             type: 'bar',
             data: {
-                labels: ['Jalisco', 'Guanajuato', 'Edo. México', 'Michoacán', 'CDMX', 'Chihuahua', 'Oaxaca', 'Puebla', 'Chiapas', 'San Luis Potosí'],
+                labels: ['Jalisco', 'Edo. México', 'Guanajuato', 'CDMX', 'Puebla', 'Chihuahua', 'Michoacán', 'Oaxaca', 'Chiapas', 'Veracruz'],
                 datasets: [{
-                    label: 'Defunciones por tránsito 2023',
-                    data: [1319, 1178, 866, 820, 816, 788, 708, 693, 664, 617],
+                    label: 'Defunciones por tránsito 2025',
+                    data: [1226, 1031, 996, 869, 844, 804, 735, 723, 627, 613],
                     backgroundColor: [
                         '#E5243B',
                         '#D93245',
