@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Los homicidios bajan en México; en Sinaloa, el conteo exige revisión | Observatorio de Seguridad Vial</title>
+    <meta name="description" content="Los certificados de defunción del INEGI registran 12.1% menos homicidios en 2025. En Sinaloa subieron 91.5% y los suicidios se mantienen en unos 9,000 al año.">
+    <meta property="og:title" content="Los homicidios bajan en México; en Sinaloa, el conteo exige revisión">
+    <meta property="og:description" content="Los certificados de defunción del INEGI registran 12.1% menos homicidios en 2025. En Sinaloa subieron 91.5% y los suicidios se mantienen en unos 9,000 al año.">
+    <meta property="og:type" content="article">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .article { max-width: 780px; margin: 0 auto; padding: 120px 24px 80px; }
+        .article__tag { display: inline-block; background: #dc2626; color: white; font-size: 0.75rem; font-weight: 700; padding: 4px 12px; border-radius: 4px; text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 16px; }
+        .article__date { color: #64748b; font-size: 0.9rem; margin-bottom: 8px; }
+        .article__title { font-size: 2.2rem; font-weight: 900; line-height: 1.15; margin-bottom: 16px; color: #0f172a; }
+        .article__subtitle { font-size: 1.15rem; color: #475569; line-height: 1.6; margin-bottom: 32px; border-left: 4px solid #dc2626; padding-left: 16px; }
+        .article__author { display: flex; align-items: center; gap: 12px; margin-bottom: 40px; padding-bottom: 24px; border-bottom: 1px solid #e2e8f0; }
+        .article__author-name { font-weight: 700; color: #0f172a; }
+        .article__author-role { font-size: 0.85rem; color: #64748b; }
+        .article__body { font-size: 1.05rem; line-height: 1.8; color: #1e293b; }
+        .article__body p { margin-bottom: 20px; }
+        .article__body h2 { font-size: 1.4rem; font-weight: 700; margin: 40px 0 16px; color: #0f172a; }
+        .article__body strong { color: #0f172a; }
+        .article__body blockquote { border-left: 4px solid #dc2626; padding: 16px 20px; margin: 24px 0; background: #fef2f2; border-radius: 0 8px 8px 0; font-style: italic; color: #991b1b; }
+
+        .data-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 16px; margin: 32px 0; }
+        .data-card { background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 12px; padding: 20px; text-align: center; }
+        .data-card__number { font-size: 2rem; font-weight: 900; color: #dc2626; }
+        .data-card__label { font-size: 0.8rem; color: #64748b; margin-top: 4px; line-height: 1.3; }
+        .data-card--dark { background: #0f172a; border-color: #0f172a; }
+        .data-card--dark .data-card__number { color: #fbbf24; }
+        .data-card--dark .data-card__label { color: #94a3b8; }
+
+        .article__body ul { margin: 0 0 20px; padding-left: 22px; }
+        .article__body li { margin-bottom: 10px; }
+        .article__body .nota { font-size: 0.85rem; color: #64748b; }
+        .tabla { overflow-x: auto; margin: 16px 0; }
+        .tabla table { width: 100%; border-collapse: collapse; font-size: 0.92rem; line-height: 1.4; }
+        .tabla th, .tabla td { padding: 10px 12px; border-bottom: 1px solid #e2e8f0; text-align: right; }
+        .tabla th:first-child, .tabla td:first-child { text-align: left; }
+        .tabla th { background: #f8fafc; color: #0f172a; }
+        .sources a { overflow-wrap: anywhere; }
+
+        .sources { margin-top: 48px; padding-top: 24px; border-top: 1px solid #e2e8f0; }
+        .sources h3 { font-size: 1rem; font-weight: 700; margin-bottom: 12px; color: #64748b; text-transform: uppercase; letter-spacing: 0.05em; }
+        .sources ol { font-size: 0.85rem; color: #64748b; line-height: 1.8; padding-left: 20px; }
+        .sources a { color: #2563eb; }
+
+        .share-box { margin-top: 40px; padding: 24px; background: #f0f9ff; border-radius: 12px; text-align: center; }
+        .share-box__title { font-weight: 700; margin-bottom: 8px; }
+        .share-box__tags { color: #2563eb; font-size: 0.9rem; }
+
+        .back-link { display: inline-flex; align-items: center; gap: 6px; margin-bottom: 24px; color: #2563eb; text-decoration: none; font-weight: 600; font-size: 0.9rem; }
+        .back-link:hover { text-decoration: underline; }
+
+        @media (max-width: 600px) {
+            .article { padding-top: 90px; }
+            .article__title { font-size: 1.6rem; }
+            .data-grid { grid-template-columns: repeat(2, 1fr); }
+            .tabla table { font-size: 0.78rem; }
+            .tabla th, .tabla td { padding: 8px 5px; }
+        }
+    </style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="header">
+    <nav class="nav container">
+        <div class="nav__logo">
+            <span class="nav__logo-icon">🔭</span>
+            <div>
+                <a href="index.html" style="text-decoration:none; color:inherit;">
+                    <div class="nav__logo-title">Observatorio de Seguridad Vial</div>
+                    <div class="nav__logo-sub">ANASEVI · Datos que salvan vidas</div>
+                </a>
+            </div>
+        </div>
+        <ul class="nav__links">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="index.html#motociclistas">Motociclistas</a></li>
+            <li><a href="index.html#reportes">Reportes</a></li>
+        </ul>
+        <button class="nav__toggle" aria-label="Menú">☰</button>
+    </nav>
+</header>
+
+<!-- ARTICLE -->
+<article class="article">
+    <a href="index.html" class="back-link">← Volver al Observatorio</a>
+
+    <span class="article__tag">Análisis del Observatorio</span>
+    <div class="article__date">Publicado el 7 de marzo de 2026 · Reescrito en diciembre de 2026 con los microdatos de 2025</div>
+    <h1 class="article__title">Los homicidios bajan en México; en Sinaloa, el conteo exige revisión</h1>
+    <p class="article__subtitle">Los certificados de defunción confirman 12% menos homicidios en 2025. La baja es menor que la de las cifras oficiales, no alcanza a Sinaloa y no se refleja en los suicidios.</p>
+
+    <div class="article__author">
+        <div>
+            <div class="article__author-name">Dr. Arturo Cervantes Trejo</div>
+            <div class="article__author-role">Epidemiólogo · Especialista en violencia y lesiones · ANASEVI</div>
+        </div>
+    </div>
+
+    <!-- KEY DATA -->
+    <div class="data-grid">
+        <div class="data-card">
+            <div class="data-card__number">-12.1%</div>
+            <div class="data-card__label">Homicidios en México, 2025 contra 2024 (INEGI)</div>
+        </div>
+        <div class="data-card data-card--dark">
+            <div class="data-card__number">29,488</div>
+            <div class="data-card__label">Homicidios registrados en 2025</div>
+        </div>
+        <div class="data-card">
+            <div class="data-card__number">+91.5%</div>
+            <div class="data-card__label">Homicidios en Sinaloa, 2025 contra 2024</div>
+        </div>
+        <div class="data-card data-card--dark">
+            <div class="data-card__number">9,020</div>
+            <div class="data-card__label">Suicidios en 2025, casi igual que en 2024</div>
+        </div>
+    </div>
+
+    <div class="article__body">
+
+        <h2>Cifras principales</h2>
+<div class="tabla"><table><thead><tr><th></th><th>2023</th><th>2024</th><th>2025</th><th>Cambio 2024-2025</th></tr></thead><tbody><tr><td>Homicidios</td><td>32,252</td><td>33,550</td><td>29,488</td><td>-12.1%</td></tr><tr><td>Tasa de homicidio por 100,000 habitantes</td><td>24.6</td><td>25.4</td><td>22.1</td><td>-12.8%</td></tr><tr><td>Suicidios</td><td>9,072</td><td>9,051</td><td>9,020</td><td>-0.3%</td></tr><tr><td>Muertes de intención no determinada</td><td>2,468</td><td>2,663</td><td>2,916</td><td>+9.5%</td></tr><tr><td>Homicidios en Sinaloa</td><td>649</td><td>1,021</td><td>1,955</td><td>+91.5%</td></tr></tbody></table></div>
+        <p class="nota">Fuente: elaboración propia con microdatos de defunciones registradas (INEGI) y población a mitad de año (CONAPO).</p>
+
+        <h2>Los certificados confirman la baja</h2>
+        <p>En 2025 se registraron 29,488 homicidios, 4,062 menos que en 2024. La cifra viene de los certificados de defunción del INEGI, una fuente distinta de las carpetas de investigación de las fiscalías. Aun así, son 42% más que los 20,762 de 2015.</p>
+        <p>¿Pudieron los homicidios esconderse en otra categoría? Las muertes de intención no determinada aumentaron en 253 y los accidentes sin especificar bajaron en 93. A nivel nacional, ese movimiento no explica una baja de 4,062. Los certificados tampoco lo ven todo: no incluyen a las personas desaparecidas ni las muertes que nunca se certificaron.</p>
+
+        <h2>Menor que la oficial</h2>
+        <p>El Secretariado Ejecutivo (SESNSP) contó 30,062 víctimas de homicidio doloso en 2024 y 23,374 en 2025: una baja de 22%, casi el doble de la que muestran los certificados. La distancia entre ambas fuentes pasó de 3,488 a 6,114 casos en un año. No son idénticas, porque una cuenta víctimas en carpetas de investigación y la otra, certificados de defunción. Las dos señalan la misma dirección, pero una diferencia que casi se duplica merece una explicación.</p>
+        <p>El dato que más se difunde es otro: el promedio diario pasó de 86.9 víctimas en septiembre de 2024 a 42.2 en noviembre de 2026, 51% menos. Compara dos meses, con cifras preliminares. Los microdatos del INEGI llegan a diciembre de 2025, así que todavía no permiten contrastar lo ocurrido en 2026.</p>
+
+        <h2>Sinaloa va en sentido contrario</h2>
+        <p>Los homicidios en Sinaloa pasaron de 1,021 a 1,955 en un año, y su tasa llegó a 61.3 por 100,000 habitantes, casi el triple de la nacional.</p>
+        <p>Ahí también hay motivos para revisar el conteo. El periódico Noroeste documentó 166 muertes violentas en diciembre de 2025, contra 128 homicidios contados por la Fiscalía. El INEGI registra para ese mes 144 homicidios y 47 muertes de intención no determinada. Estas últimas sumaron 13 entre enero y julio, y 146 entre agosto y diciembre. No todas son homicidios, pero un cambio así pide una explicación pública, caso por caso.</p>
+
+        <h2>Los suicidios no bajan</h2>
+        <p>Entre 2010 y 2023 los suicidios aumentaron 81%, de 5,012 a 9,072. Desde entonces se mantienen en torno a 9,000 al año: 25 personas cada día. No es un repunte reciente; es un nivel alto que se volvió estable.</p>
+        <p>Otra medida es la de los casos atendidos por lesión autoinfligida o intento de suicidio. Pasaron de 311 a 347 (+11.6%) entre el inicio de 2025 y el de 2026, según el Boletín Epidemiológico. Con números tan pequeños, el porcentaje debe leerse con cautela.</p>
+
+        <h2>Qué proponemos</h2>
+        <ul>
+        <li>Publicar cada mes, junto a los homicidios dolosos, las muertes por causa por determinar, los enfrentamientos y las desapariciones.</li>
+        <li>Conciliar de forma periódica las carpetas de las fiscalías con los certificados de defunción, empezando por Sinaloa.</li>
+        <li>Dar a los suicidios un seguimiento público con la misma frecuencia que a los homicidios.</li>
+        </ul>
+
+        <h2>Nota de corrección</h2>
+        <p>La versión de marzo de 2026 sostenía que la baja de homicidios no era real y que los suicidios se disparaban. Los microdatos de 2025, publicados después, no respaldan esas afirmaciones a nivel nacional. También presentaba como aumento de suicidios lo que era un aumento de intentos atendidos.</p>
+    </div>
+
+    <!-- SOURCES -->
+    <div class="sources">
+        <h3>Fuentes</h3>
+        <ol>
+            <li>INEGI, Estadísticas de Defunciones Registradas 2010-2025, microdatos: <a href="https://www.inegi.org.mx/programas/edr/" target="_blank" rel="noopener">https://www.inegi.org.mx/programas/edr/</a> Homicidio X85-Y09, suicidio X60-X84, intención no determinada Y10-Y34, accidente no especificado X59; año de registro y entidad de ocurrencia. Las cifras mensuales incluyen muertes ocurridas y registradas en el mismo año.</li>
+            <li>CONAPO, población a mitad de año 1950-2070: <a href="https://conapo.segob.gob.mx/work/models/CONAPO/pry23/DB/ConDem50a19_ProyPob20a70.zip" target="_blank" rel="noopener">https://conapo.segob.gob.mx/work/models/CONAPO/pry23/DB/ConDem50a19_ProyPob20a70.zip</a></li>
+            <li>SESNSP, víctimas de homicidio doloso en 2024 y 2025, citado por Animal Político: <a href="https://www.grupoanimal.mx/seguridad/homicidios-delitos-desapariciones-metodologia-federal" target="_blank" rel="noopener">https://www.grupoanimal.mx/seguridad/homicidios-delitos-desapariciones-metodologia-federal</a></li>
+            <li>SESNSP, promedio diario a noviembre de 2026, citado por Crónica (9 de diciembre de 2026): <a href="https://www.cronica.com.mx/nacional/2026/12/09/homicidios-dolosos-disminuyen-51-en-mexico-desde-septiembre-de-2024-sesnsp/" target="_blank" rel="noopener">https://www.cronica.com.mx/nacional/2026/12/09/homicidios-dolosos-disminuyen-51-en-mexico-desde-septiembre-de-2024-sesnsp/</a></li>
+            <li>Noroeste, citado por Animal Político: <a href="https://www.grupoanimal.mx/seguridad/homicidios-delitos-desapariciones-metodologia-federal" target="_blank" rel="noopener">https://www.grupoanimal.mx/seguridad/homicidios-delitos-desapariciones-metodologia-federal</a></li>
+            <li>Boletín Epidemiológico, Secretaría de Salud, datos al 14 de febrero de 2026, citado por Excélsior: <a href="https://www.excelsior.com.mx/nacional/depresion-y-suicidio-males-persistentes" target="_blank" rel="noopener">https://www.excelsior.com.mx/nacional/depresion-y-suicidio-males-persistentes</a></li>
+        </ol>
+    </div>
+
+    <!-- SHARE -->
+    <div class="share-box">
+        <div class="share-box__title">Comparte este análisis</div>
+        <div class="share-box__tags">#CienciaPrevieneViolencia #SaludMental #SeguridadPública</div>
+    </div>
+
+    <!-- LÍNEA DE AYUDA -->
+    <div style="margin-top: 32px; padding: 20px; background: #fef3c7; border-radius: 12px; text-align: center; font-size: 0.9rem;">
+        <strong>Si tú o alguien que conoces necesita ayuda:</strong><br>
+        Línea de la Vida: <strong>800 911 2000</strong> (24 horas, gratuita)<br>
+        SAPTEL: <strong>55 5259 8121</strong>
+    </div>
+
+</article>
+
+<!-- FOOTER -->
+<footer class="footer">
+    <div class="container">
+        <div class="footer__content">
+            <p>© 2026 Observatorio de Seguridad Vial · ANASEVI</p>
+            <p>Datos abiertos · Evidencia para políticas públicas · Agenda 2030</p>
+        </div>
+    </div>
+</footer>
+
+<script data-goatcounter="https://observatoriovial.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
