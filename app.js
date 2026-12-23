@@ -248,9 +248,9 @@ function initSubscribe() {
         );
         
         // Open email client with pre-filled message
-        window.location.href = `mailto:enikuaha@gmail.com?subject=${subject}&body=${body}`;
+        window.location.href = `mailto:arturocer@gmail.com?subject=${subject}&body=${body}`;
         
-        alert('¡Gracias! Se abrirá tu correo electrónico para confirmar tu suscripción. Si no se abre, escríbenos directamente a enikuaha@gmail.com');
+        alert('¡Gracias! Se abrirá tu correo electrónico para confirmar tu suscripción. Si no se abre, escríbenos directamente a arturocer@gmail.com');
         form.reset();
     });
 }
