@@ -23,7 +23,7 @@ function updateCountdown() {
 // - 2nd Decade target (2030): 4,154
 // - Linear interpolation for yearly targets
 // - Excess = actual deaths - target for each year
-// - Data: INEGI microdata 2015-2023
+// - Data: INEGI microdata 2015-2025
 
 function calculateExcessDeaths() {
     const baseline2011 = 16615; // Approximate baseline
@@ -34,7 +34,8 @@ function calculateExcessDeaths() {
     const actual = {
         2011: 16615, 2012: 17102, 2013: 15853, 2014: 15886,
         2015: 16645, 2016: 16761, 2017: 16419, 2018: 16035,
-        2019: 15156, 2020: 14020, 2021: 15119, 2022: 16414, 2023: 17280
+        2019: 15156, 2020: 14020, 2021: 15119, 2022: 16414, 2023: 17280,
+        2024: 17079, 2025: 16513
     };
 
     // Linear target trajectory
@@ -54,13 +55,6 @@ function calculateExcessDeaths() {
     for (const [year, deaths] of Object.entries(actual)) {
         const target = targetForYear(parseInt(year));
         const excess = Math.max(0, deaths - target);
-        totalExcess += Math.round(excess);
-    }
-
-    // Estimate 2024-2025 based on trend (conservative: same as 2023)
-    for (let year = 2024; year <= 2025; year++) {
-        const target = targetForYear(year);
-        const excess = Math.max(0, 17280 - target); // Use 2023 as estimate
         totalExcess += Math.round(excess);
     }
 
@@ -140,7 +134,7 @@ function initCharts() {
         new Chart(ctx2, {
             type: 'doughnut',
             data: {
-                labels: ['Motociclistas', 'Peatones', 'Vehículo', 'Ciclistas', 'Otros'],
+                labels: ['Motociclistas', 'Peatones', 'Vehículo', 'Ciclistas', 'Sin especificar'],
                 datasets: [{
                     data: [2885, 3104, 2159, 190, 8942],
                     backgroundColor: [
@@ -174,10 +168,10 @@ function initCharts() {
         new Chart(ctx3, {
             type: 'bar',
             data: {
-                labels: ['Jalisco', 'Guanajuato', 'Edo. México', 'Chihuahua', 'Michoacán', 'CDMX', 'Oaxaca', 'Puebla', 'Chiapas', 'San Luis Potosí'],
+                labels: ['Jalisco', 'Guanajuato', 'Edo. México', 'Michoacán', 'CDMX', 'Chihuahua', 'Oaxaca', 'Puebla', 'Chiapas', 'San Luis Potosí'],
                 datasets: [{
                     label: 'Defunciones por tránsito 2023',
-                    data: [1341, 1183, 866, 838, 825, 816, 723, 697, 669, 620],
+                    data: [1319, 1178, 866, 820, 816, 788, 708, 693, 664, 617],
                     backgroundColor: [
                         '#E5243B',
                         '#D93245',
